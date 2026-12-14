@@ -1,0 +1,145 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-brand: #ff5500;
+  --color-brand-hover: #e04800;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #111111;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  html.dark {
+    background-color: #0e0e10;
+    color: #f5f5f5;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Systematic Swiss Grid subtle canvas lines */
+.bg-systematic-grid {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 17, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 17, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+html.dark .bg-systematic-grid {
+  background-color: #0e0e10;
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Global dark mode adaptation for Systematic Grid pages */
+:where(html.dark) .bg-white {
+  background-color: #161619;
+}
+
+:where(html.dark) .bg-neutral-50 {
+  background-color: #1c1c20;
+}
+
+:where(html.dark) .bg-neutral-100 {
+  background-color: #232328;
+}
+
+:where(html.dark) .bg-neutral-900 {
+  background-color: #2f2f36;
+}
+
+:where(html.dark) .border-neutral-900 {
+  border-color: #3f3f48;
+}
+
+:where(html.dark) .border-neutral-200 {
+  border-color: #2b2b32;
+}
+
+:where(html.dark) .border-neutral-300 {
+  border-color: #36363f;
+}
+
+:where(html.dark) .text-neutral-950 {
+  color: #f5f5f7;
+}
+
+:where(html.dark) .text-neutral-900 {
+  color: #e4e4e7;
+}
+
+:where(html.dark) .text-neutral-800 {
+  color: #d4d4d8;
+}
+
+:where(html.dark) .text-neutral-700 {
+  color: #b4b4bd;
+}
+
+:where(html.dark) .text-neutral-600 {
+  color: #9e9ea8;
+}
+
+:where(html.dark) .text-neutral-500 {
+  color: #85858f;
+}
+
+:where(html.dark) .hover\:bg-neutral-100:hover {
+  background-color: #24242a;
+}
+
+:where(html.dark) .hover\:bg-neutral-50:hover {
+  background-color: #1f1f24;
+}
+
+:where(html.dark) input:not([type='checkbox']):not([type='radio']),
+:where(html.dark) textarea,
+:where(html.dark) select {
+  background-color: #121215;
+  color: #f5f5f7;
+}
+
+:where(html.dark) input::placeholder,
+:where(html.dark) textarea::placeholder {
+  color: #71717a;
+}
+
+:where(html.dark) .bg-red-50 {
+  background-color: #2a1416;
+}
+:where(html.dark) .text-red-900 {
+  color: #fecaca;
+}
+
+:where(html.dark) .bg-emerald-50 {
+  background-color: #0f291e;
+}
+:where(html.dark) .text-emerald-900 {
+  color: #a7f3d0;
+}
+
+:where(html.dark) .bg-amber-50 {
+  background-color: #2a210f;
+}
+:where(html.dark) .text-amber-950,
+:where(html.dark) .text-amber-900 {
+  color: #fde68a;
+}

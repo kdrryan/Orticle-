@@ -1,0 +1,6 @@
+{
+  "name": "Orticle Kuis",
+  "description": "Platform kuis interaktif untuk sekolah di Indonesia: buat soal campuran, bagikan kode atau QR, dan main mandiri maupun live bersama kelas.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
